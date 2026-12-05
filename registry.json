@@ -1,7 +1,7 @@
 {
   "$schema": "./schema.json",
   "version": 1,
-  "updated": "2026-11-18",
+  "updated": "2026-12-05",
   "packages": [
     {
       "name": "osien-stack",
@@ -3735,6 +3735,25 @@
         "cve"
       ],
       "license": "MIT"
+    },
+    {
+      "name": "kling-cli",
+      "type": "skill",
+      "version": "0.2.7",
+      "description": "Official Kling CLI Skill for image and video generation, reusable Elements, and motion control via Kling MCP.",
+      "author": "klingai-tech",
+      "repo": "https://github.com/klingai-tech/skills",
+      "path": "SKILL.md",
+      "install": "git",
+      "tags": [
+        "kling",
+        "cli",
+        "image-generation",
+        "video-generation",
+        "mcp",
+        "official"
+      ],
+      "license": "Unspecified (no LICENSE file in source repository)"
     }
   ]
 }
