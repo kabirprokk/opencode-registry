@@ -3735,6 +3735,23 @@
         "cve"
       ],
       "license": "MIT"
+    },
+    {
+      "name": "lintlang",
+      "type": "skill",
+      "version": "1.0.0",
+      "description": "Lint named OpenCode skills, agent instructions, and tool definitions before agents use them. The local LintLang CLI reports rule IDs and repair guidance without model calls.",
+      "author": "hermes-labs-ai",
+      "repo": "https://github.com/hermes-labs-ai/lintlang",
+      "path": "skills/lintlang",
+      "install": "git",
+      "tags": [
+        "linting",
+        "agent-instructions",
+        "skills",
+        "static-analysis"
+      ],
+      "license": "Apache-2.0"
     }
   ]
 }
